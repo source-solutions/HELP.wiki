@@ -1,4 +1,4 @@
-Welcome to the `SE Basic IV` <var>Cordelia</var> 4.2.0 online help system
+Welcome to the SE Basic IV Cordelia 4.2.0 online help system
 ***
 Enter a [`KEYWORD`](KEYWORD), [`TOPICS`](TOPICS), or [`EXIT`](EXIT) to return to BASIC.
 
