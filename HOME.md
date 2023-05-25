@@ -17,4 +17,4 @@ Enter a [`KEYWORD`](KEYWORD), [`TOPICS`](TOPICS), or [`EXIT`](EXIT) to return to
 ***
 This documentation is copyright (C)2012-2023 Source Solutions, Inc.
 Portions copyright (C)2014-2019 Rob Hagemans. Licensed under a Creative Commons
-Attribution-ShareAlike 4.0 International License.
+Attribution-ShareAlike 4.0 International [`LICENSE`](LICENSE).
