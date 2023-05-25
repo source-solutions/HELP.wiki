@@ -1,2 +1,3 @@
-This documentation is copyright © 2012-2023 [Source Solutions, Inc](https://sourcesolutions.itch.io/). Portions copyright © 2014-2019 [Rob Hagemans](http://robhagemans.github.io/pcbasic/doc/2.0/).  
+This documentation is copyright © 2012-2023 [Source Solutions, Inc](https://sourcesolutions.itch.io/).
+Portions copyright © 2014-2019 [Rob Hagemans](http://robhagemans.github.io/pcbasic/doc/2.0/).  
 Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/legalcode).
