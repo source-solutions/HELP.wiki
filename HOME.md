@@ -1,6 +1,6 @@
 Welcome to the SE Basic IV Cordelia 4.2.0 online help system
 ***
-Enter a [`KEYWORD`](KEYWORD), [`TOPICS`](TOPICS), or [`EXIT`](EXIT) to return to BASIC.
+Enter a [`KEYWORD`](KEYWORD), [`TOPICS`](TOPICS), or [`EXIT`](EXIT) to return to [`BASIC`](BASIC).
 
 #### Functions
 [`ABS`](ABS), [`ACOS`](ACOS), [`ASC`](ASC), [`ASIN`](ASIN), [`ATAN`](ATAN), [`CHR$`](CHR$), [`COS`](COS), [`DEEK`](DEEK), [`EXP`](EXP), [`FIX`](FIX), [`FN`](FN), [`INKEY$`](INKEY$), [`INP`](INP), [`INSTR`](INSTR),
