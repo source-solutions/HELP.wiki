@@ -1,7 +1,8 @@
 ## Additional topic list
 ***
-Press `Return` and then enter the topic name.
+Enter the topic name then press `Return`.
 
+* [`HOME`](HOME): Help start page
 * [`OVERVIEW`](OVERVIEW): Quick start guide
 * [`EDITOR`](EDITOR): The working environment
 * [`KEYBOARD`](KEYBOARD): Keyboard reference
