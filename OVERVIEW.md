@@ -1,5 +1,7 @@
 ### Overview
 ***
+SE Basic IV is licensed under the GNU General Public License version 3 ([`GPL3`](GPL3)).
+
 This quick start guide covers installation and elementary use of SE Basic IV.
 For more information refer to the [SE Basic IV documentation](Home).
 
