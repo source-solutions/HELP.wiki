@@ -1,4 +1,4 @@
-### Welcome to the SE Basic IV help wiki
+# Welcome to the SE Basic IV help wiki
 ***
 * Press `RETURN` to return to this menu.
 * Enter the name of a `TOPIC` to display it.
