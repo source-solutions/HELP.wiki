@@ -1,3 +1,30 @@
 # Acknowledgements
+***
+SE Basic IV 4.2.0 Cordelia.
 
-text
+Copyright (C)1981-2023 Source Solutions, Inc.
+
+Based on T/S1000 BASIC by John Grant and Steven Vickers.
+
+Written by Andrew Owen with contributions from Ian Collier, Jonathan Hartson, 
+Richard Kelsh, Slavo Labsky, Jiri LeMac, Ian Logan, Gerton Lunter, Kevin Males,
+Daniel Nagy, Milan Pikula, Einar Saukus and Andy Wright.
+
+Hardware development by Samuel Baselga, Jordi Bayo,
+Miguel Angel Rodríguez Jodar, Chris Smith, Don Superfo and Antonio Villena.
+
+Development tools by Juan Carlos Gonzalez Amestoy, Cesar Hernandez Bano, 
+Edouard Berge, Rebecca Bettencourt, Simon Brattel, Miguel Guerreiro, 
+Philip Kendal and Gunter Woigk.
+
+Testing by Eduardo Llana Ugalde and Chris Young
+
+Documentation adapted from an original work by Rob Hagemans.
+
+Localization by Joana Araujo, Mette Hafstad Attar, Baskman, Johanna Behm, 
+Ivan Benishek, Sebastian Braunert, Andrea Cebrián, Aiko Chiba, Pia Christensen, 
+Giulia Crotti, Caroline Eira, Arda Erdikmen, Rodrigo Fernandes, Nazar Grymnak, 
+Davide Guida, Ray Juodvirsis, Vessela Kateva, Vasiliki Korfiati, 
+Anestis Koutsoudis, Mike van der Lee, François Lionet, Subi Nga, Wout Plattel, 
+Antonela Prusina, João Diogo Ramos, Alex Semenov, Jad Sinoradzka, 
+Rossella Squillace, Dora Stancu and Tiia Tsurkka.
