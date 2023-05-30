@@ -1,7 +1,6 @@
 # Acknowledgments
 ***
 SE Basic IV 4.2.0 Cordelia.
-
 Copyright (C)1981-2023 Source Solutions, Inc.
 
 Based on T/S1000 BASIC by John Grant and Steven Vickers.
@@ -11,13 +10,13 @@ Richard Kelsh, Slavo Labsky, Jiri LeMac, Ian Logan, Gerton Lunter, Kevin Males,
 Daniel Nagy, Milan Pikula, Einar Saukus and Andy Wright.
 
 Hardware development by Samuel Baselga, Jordi Bayo,
-Miguel Angel Rodríguez Jodar, Chris Smith, Don Superfo and Antonio Villena.
+Miguel Angel Rodriguez Jodar, Chris Smith, Don Superfo and Antonio Villena.
 
 Development tools by Juan Carlos Gonzalez Amestoy, Cesar Hernandez Bano, 
 Edouard Berge, Rebecca Bettencourt, Simon Brattel, Miguel Guerreiro, 
 Philip Kendal and Gunter Woigk.
 
-Testing by Eduardo Llana Ugalde and Chris Young
+Testing by Eduardo Llana Ugalde and Chris Young.
 
 Documentation adapted from an original work by Rob Hagemans.
 
@@ -35,3 +34,4 @@ APBDeveloper, John van der Vuurst, Andrew Stephen, Matt Myers, Ramon Martinez
 Palomares, Benjamin Kleiner, Guy Black, Paul Becker, Robsoft, Manuel Montoto, 
 Gavin Haubelt, Tom Wilson, Charles Stanhope, John Young, Igmar Palsenberg, 
 Richard Hallas, Alexander Sharikhin, Mattew Butch and Warren Stanley.
+
