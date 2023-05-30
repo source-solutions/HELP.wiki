@@ -21,7 +21,7 @@ followed by a comma, no question mark is added.
 * If a given <code><var>var_n</var></code> is a numeric variable, the value entered must be number
   literal.
 * Characters beyond the 255th character of the screen line are discarded.
-* If user input is interrupted by <kbd>Ctrl</kbd>+<kbd>Break</kbd>, [`CONT`](#CONT) will re-execute the `INPUT`
+* If user input is interrupted by <kbd>Ctrl</kbd>+<kbd>Break</kbd>, [`CONT`](CONT) will re-execute the `INPUT`
   statement.
 
 #### Errors

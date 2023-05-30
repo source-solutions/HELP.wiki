@@ -6,7 +6,7 @@ Returns a string of <code><var>length</var></code> times the character <code><va
 
 #### Parameters
 * If <code><var>char</var></code> is a numeric expression, it must be in `[0 to 255]` and is interpreted 
-  as the [code point](#code-point) of the character.
+  as the [code point](code-point) of the character.
 * If <code><var>char</var></code> is a string expression, its first character is used.
 
 #### Errors

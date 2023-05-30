@@ -2,7 +2,7 @@
 ***
 <code><b>NEXT</b> [<var>var_0</var> [<b>,</b> <var>var_1</var>] ...]</code>
 
-Iterates a `FOR` to `NEXT` loop: increments the loop variable and jumps to the [`FOR`](#FOR)
+Iterates a `FOR` to `NEXT` loop: increments the loop variable and jumps to the [`FOR`](FOR)
 statement. If no variables are specified, next matches the most recent `FOR`
 statement. Several nested `NEXT` statements can be consolidated into one by using the variable list. If one or more variables are specified, their order must
 match the order of earlier `FOR` statements.

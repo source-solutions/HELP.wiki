@@ -5,7 +5,7 @@
 Removes an empty folder on a disk device.
 
 #### Parameters
-The string expression <code><var>dir_spec</var></code> is a valid [file specification](#file-specification) that specifies
+The string expression <code><var>dir_spec</var></code> is a valid [filespec](FILESPEC) that specifies
 the path and name of the folder.
 
 #### Errors

@@ -2,13 +2,13 @@
 ***
 <code><b>LOAD</b> <var>file_spec</var> [<b>,{"R"|"T"}</b>]</code>
 
-Loads the program stored in a file into memory. Existing variables will be cleared and any program in memory will be erased. `LOAD` implies a `[CLEAR](#CLEAR)`.
+Loads the program stored in a file into memory. Existing variables will be cleared and any program in memory will be erased. `LOAD` implies a `[CLEAR](CLEAR)`.
 
 If `,"R"` is specified, keeps all data files open and runs the specified file.
 If `,"T"` is specified, loads a tokenized program.
 
 #### Parameters
-The string expression <var>file_spec</var> is a valid [file specification](#file-specification) indicating the
+The string expression <var>file_spec</var> is a valid [filespec](FILESPEC) indicating the
 file to read the program from.
 
 #### Notes

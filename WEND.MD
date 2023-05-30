@@ -2,7 +2,7 @@
 ***
 <code><b>WEND</b></code>
 
-Iterates a `WHILE-WEND` loop: jumps to the matching [`WHILE`](#WHILE) statement, where its
+Iterates a `WHILE-WEND` loop: jumps to the matching [`WHILE`](WHILE) statement, where its
 condition can be checked.
 
 #### Notes

@@ -7,7 +7,7 @@ Stores the current program in a file.
 If `,"T"` is specified, saves a tokenized program.
 
 #### Parameters
-The string expression <code><var>file_spec</var></code> is a valid [file specification](#file-specification) indicating the
+The string expression <code><var>file_spec</var></code> is a valid [filespec](FILESPEC) indicating the
 file to store to.
 
 #### Notes

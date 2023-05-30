@@ -1,0 +1,18 @@
+---
+ titlepage: true
+ title: "Programming SE Basic IV"
+ author: "Rob Hagemans"
+ date: \today
+ subtitle: "Cordelia 4.2.0"
+ subject: "Classic BASIC Programming"
+ keywords: "BASIC"
+ toc: true
+ numbersections: true
+ geometry: margin=2cm
+ urlcolor: blue
+ header-includes: |
+    \usepackage{fancyhdr}
+    \pagestyle{fancy}
+    \lfoot{SE Basic IV}
+    \rfoot{Cordelia 4.2.0}
+---

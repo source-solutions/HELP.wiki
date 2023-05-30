@@ -2,7 +2,7 @@
 ***
 <code><var>value</var> <b>= VAL(</b><var>string</var><b>)</b></code>
 
-Returns the numeric value of the string expression <code><var>string</var></code>. See the section on [numeric literals](#Numeric-literals) for the recognised number formats.
+Returns the numeric value of the string expression <code><var>string</var></code>. See the section on [numeric literals](Numeric-literals) for the recognised number formats.
 
 #### Notes
 * Spaces before a number are ignored: `VAL(" 10")` returns `10`. But unlike 

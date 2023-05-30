@@ -2,7 +2,7 @@
 ***
 <code><b>GO</b>[ ]<b>SUB</b><var>line_number</var> [<var>anything</var>]</code>
 
-Jumps to a subroutine at <code><var>line_number</var></code>. The next [`RETURN`](#RETURN) statement jumps back to the statement after `GOSUB`. Anything after <code><var>line_number</var></code> until the end of the 
+Jumps to a subroutine at <code><var>line_number</var></code>. The next [`RETURN`](RETURN) statement jumps back to the statement after `GOSUB`. Anything after <code><var>line_number</var></code> until the end of the 
 statement is ignored. If executed from a direct line, `GOSUB` runs the subroutine and the following `RETURN` returns execution to the direct line.
 
 #### Parameters

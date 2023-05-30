@@ -5,7 +5,7 @@
 Initiates a `FOR` to `NEXT` loop.
 
 Initially, <code><var>loop_var</var></code> is set to <code><var>start</var></code>. Then, the statements between the `FOR` 
-statement and the [`NEXT`](#NEXT) statement are executed and <code><var>loop_var</var></code> is incremented by 
+statement and the [`NEXT`](NEXT) statement are executed and <code><var>loop_var</var></code> is incremented by 
 <code><var>step</var></code> (if <code><var>step</var></code> is not specified, by `1`). This is repeated until <code><var>loop_var</var></code> has 
 become greater than <code><var>stop</var></code>. Execution then continues at the statement following 
 `NEXT`. The value of <code><var>loop_var</var></code> equals <code><var>stop</var></code>+<code><var>step</var></code> after the loop.

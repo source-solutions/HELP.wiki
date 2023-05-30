@@ -11,7 +11,7 @@ Seeds the random number generator with <code><var>expr</var></code>.
 * For the same seed, SE Basic IV produces different pseudorandom numbers from
   Microsoft BASIC.
 * The random number generator is very poor and should not be used for serious
-  purposes. See [`RND`](#RND) for details.
+  purposes. See [`RND`](RND) for details.
 
 #### Errors
 * <code><var>expr</var></code> has a string value: <samp>Illegal function call</samp>.

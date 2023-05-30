@@ -16,12 +16,12 @@ If <code><var>truth_value</var></code> is non-zero, executes <code><var>compound
 
 #### Notes
 * The comma is optional and ignored.
-* [`ELSE`](#ELSE) clauses are optional; they are bound to the innermost free `IF` statement
+* [`ELSE`](ELSE) clauses are optional; they are bound to the innermost free `IF` statement
   if nested. Additional `ELSE` clauses that have no matching `IF` are ignored.
 * All clauses must be on the same program line.
 * `THEN` and `GOTO` are interchangeable; which one is chosen is independent of
   whether a statement or a line number is given. `GOTO PRINT 1`</code>` is fine.
-* As in [`GOTO`](#GOTO), anything after the line number is ignored.
+* As in [`GOTO`](GOTO), anything after the line number is ignored.
 
 #### Errors
 * If <code><var>truth_value</var></code> has a string value: <samp>Type mismatch</samp>.

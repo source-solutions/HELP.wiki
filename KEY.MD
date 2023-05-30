@@ -12,7 +12,7 @@ of `string_value` are stored.
 #### Notes
 * If `key_id` is not in the prescribed range, an error is raised.
 * If `string_value` is the empty string or the first character of `string_value` is
-  `CHR$(0)`, the function key macro is switched off and subsequent catching of the  associated function key with [`INKEY$`](#INKEY$) is enabled.
+  `CHR$(0)`, the function key macro is switched off and subsequent catching of the  associated function key with [`INKEY$`](INKEYS) is enabled.
 
 #### Errors
 * `key_id` is not in `[-32768 to 32767]`: <samp>Overflow</samp>.
@@ -27,7 +27,7 @@ Prints a list of the 15 function keys with the function-key macros defined for
 those keys to the console.
 
 Most characters are represented by their symbol equivalent in the current
-[codepage](#codepage). However, some characters get a different representation, which is a symbolic representation of the effect as control characters on the screen.
+[codepage](codepage). However, some characters get a different representation, which is a symbolic representation of the effect as control characters on the screen.
 
 
 ### KEY (macro toggle)

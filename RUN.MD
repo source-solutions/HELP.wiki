@@ -3,7 +3,7 @@
 <code><b>RUN</b> [<var>line_number</var> | <var>app_name</var> [, <var>p0</var>, <var>p1</var>, ...]]</code>
 
 Executes a program. Existing variables will be cleared and any program in memory
-will be erased. <code>RUN</code> implies a [`CLEAR`](#CLEAR). If an <code><var>app_name</var></code> is specified, opens the
+will be erased. <code>RUN</code> implies a [`CLEAR`](CLEAR). If an <code><var>app_name</var></code> is specified, opens the
 application.
 
 #### Parameters

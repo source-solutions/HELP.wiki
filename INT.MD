@@ -8,7 +8,7 @@ Returns <code><var>number</var></code> truncated towards negative infinity.
 <code><var>number</var></code> is a numeric expression.
 
 #### Notes
-[`FIX`](#FIX) truncates towards zero: it removes the fractional part. By contrast, `INT` 
+[`FIX`](FIX) truncates towards zero: it removes the fractional part. By contrast, `INT` 
 truncates towards negative infinity.
 
 #### Errors

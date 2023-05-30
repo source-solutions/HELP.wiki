@@ -7,7 +7,7 @@ and including <code><var>line_number_1</var></code>. Also stops program executio
 the user. In all cases, any further statements in a compound after <code>LIST</code> will be ignored, both in a program and in direct mode.
 
 When listing to the screen, the same control characters are recognised as in the
-[`PRINT`](#PRINT) statement.
+[`PRINT`](PRINT) statement.
 
 #### Notes
 * In Microsoft BASIC, `LIST` will not show line numbers `65531` to `65535` inclusive.

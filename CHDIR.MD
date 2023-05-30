@@ -6,7 +6,7 @@ Change the current folder on a disk device to <code><var>dir_spec</var></code>. 
 own current folder.
 
 #### Parameters
-The string expression <code><var>dir_spec</var></code> is a valid [file specification](#file-specification) indicating an 
+The string expression <code><var>dir_spec</var></code> is a valid [filespec](FILESPEC) indicating an 
 existing folder on a disk device.
 
 #### Errors

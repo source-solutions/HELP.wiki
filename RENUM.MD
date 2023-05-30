@@ -9,7 +9,7 @@ last line edited. <code><var>increment</var></code> is a line number but must no
 
 #### Notes
 The following keywords can reference line numbers, which will be renumbered by
-`RENUM`: [`GOSUB`](#GOSUB), [`GOTO`](#GOTO), [`LIST`](#LIST), [`RESTORE`](#RESTORE), [`RUN`](#RUN).
+`RENUM`: [`GOSUB`](GOSUB), [`GOTO`](GOTO), [`LIST`](LIST), [`RESTORE`](RESTORE), [`RUN`](RUN).
 
 #### Errors
 * Any of the parameters is not in `[0 to 65529]`: <samp>Syntax error</samp>.

@@ -2,7 +2,7 @@
 ***
 <code><var>result</var> <b>= FN</b>[ ]<var>name</var> [<b>(</b><var>arg_0</var> [<b>,</b> <var>arg_1</var>] ...<b>)</b></code>
 
-Evaluates the user-defined function previously defined with [`DEF FN`](#DEF-FN) <code><var>name</var></code>. 
+Evaluates the user-defined function previously defined with [`DEF FN`](DEF-FN) <code><var>name</var></code>. 
 Spaces between `FN` and <code><var>name</var></code> are required.
 
 #### Parameters

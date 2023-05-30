@@ -8,7 +8,7 @@ specified, output goes to the file or device open under that number.
 
 When writing a string expression to the screen, the following control characters
 have special meaning. Other characters are shown as their corresponding glyph in
-the current [codepage](#codepage).
+the current [codepage](codepage).
 
 Code | Chr | Effect
 -----|-----|------------------------------------------------------------------
