@@ -21,10 +21,17 @@ Testing by Eduardo Llana Ugalde and Chris Young
 
 Documentation adapted from an original work by Rob Hagemans.
 
-Localization by Joana Araujo, Mette Hafstad Attar, Baskman, Johanna Behm, 
-Ivan Benishek, Sebastian Braunert, Andrea Cebrián, Aiko Chiba, Pia Christensen, 
-Giulia Crotti, Caroline Eira, Arda Erdikmen, Rodrigo Fernandes, Nazar Grymnak, 
-Davide Guida, Ray Juodvirsis, Vessela Kateva, Vasiliki Korfiati, 
-Anestis Koutsoudis, Mike van der Lee, François Lionet, Subi Nga, Wout Plattel, 
-Antonela Prusina, João Diogo Ramos, Alex Semenov, Jad Sinoradzka, 
-Rossella Squillace, Dora Stancu and Tiia Tsurkka.
+Localization with support from Translation Commons and Weblate by Joana Araujo, 
+Mette Hafstad Attar, Baskman, Johanna Behm, Ivan Benishek, Andrea Cebrián, 
+Aiko Chiba, Pia Christensen, Giulia Crotti, Caroline Eira, Arda Erdikmen, 
+Rodrigo Fernandes, Nazar Grymnak, Davide Guida, Ray Juodvirsis, Vessela Kateva, 
+Vasiliki Korfiati, Anestis Koutsoudis, Mike van der Lee, François Lionet, 
+Subi Nga, Wout Plattel, Antonela Prusina, João Diogo Ramos, Alex Semenov, 
+Jad Sinoradzka, Rossella Squillace, Dora Stancu and Tiia Tsurkka.
+
+Patreon support by Sebastian Braunert, Ricardo Calcagno, Gregory Zentkovich, 
+Bruno Silva, Nikolay Ivanchev, John Cook, George Schizas, Thomas Jager, 
+APBDeveloper, John van der Vuurst, Andrew Stephen, Matt Myers, Ramon Martinez 
+Palomares, Benjamin Kleiner, Guy Black, Paul Becker, Robsoft, Manuel Montoto, 
+Gavin Haubelt, Tom Wilson, Charles Stanhope, John Young, Igmar Palsenberg, 
+Richard Hallas, Alexander Sharikhin, Mattew Butch and Warren Stanley.
