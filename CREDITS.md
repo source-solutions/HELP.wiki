@@ -1,4 +1,4 @@
-# Acknowledgements
+# Acknowledgments
 ***
 SE Basic IV 4.2.0 Cordelia.
 
