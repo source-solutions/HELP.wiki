@@ -7,7 +7,7 @@ Based on T/S1000 BASIC by John Grant and Steven Vickers.
 
 Written by Andrew Owen with contributions from Ian Collier, Jonathan Hartson, 
 Richard Kelsh, Slavo Labsky, Jiri LeMac, Ian Logan, Gerton Lunter, Kevin Males,
-Daniel Nagy, Milan Pikula, Einar Saukus and Andy Wright.
+Daniel Nagy, Milan Pikula, Einar Saukas and Andy Wright.
 
 Hardware development by Samuel Baselga, Jordi Bayo,
 Miguel Angel Rodriguez Jodar, Chris Smith, Don Superfo and Antonio Villena.
