@@ -12,9 +12,9 @@ Daniel Nagy, Milan Pikula, Einar Saukas and Andy Wright.
 Hardware development by Samuel Baselga, Jordi Bayo,
 Miguel Angel Rodriguez Jodar, Chris Smith, Don Superfo and Antonio Villena.
 
-Development tools by Juan Carlos Gonzalez Amestoy, Cesar Hernandez Bano, 
-Edouard Berge, Rebecca Bettencourt, Simon Brattel, Miguel Guerreiro, 
-Philip Kendal and Gunter Woigk.
+Development tools by Juan Carlos Gonzalez Amestoy, Mark Boyd,
+Cesar Hernandez Bano, Edouard Berge, Rebecca Bettencourt, Simon Brattel,
+Paul Dunn, Miguel Guerreiro, Philip Kendal, Gunter Woigk and Mark Woodmass.
 
 Testing by Eduardo Llana Ugalde and Chris Young.
 
