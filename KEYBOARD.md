@@ -1,6 +1,6 @@
 ### Matrix keyboards
 ***
-It's possible to use SE Basic IV with computers with simple matrix keyboards.
+It's possible to use SE BASIC with computers with simple matrix keyboards.
 These omit the function keys, but all other keys are accessible:
 
 +----+----+----+----+----+----+----+----+----+----+

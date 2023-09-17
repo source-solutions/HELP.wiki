@@ -1,6 +1,6 @@
 ---
  titlepage: true
- title: "Programming SE Basic IV"
+ title: "Programming SE BASIC"
  author: "Rob Hagemans"
  date: \today
  subtitle: "Cordelia 4.2.0"
@@ -13,6 +13,6 @@
  header-includes: |
     \usepackage{fancyhdr}
     \pagestyle{fancy}
-    \lfoot{SE Basic IV}
+    \lfoot{SE BASIC}
     \rfoot{Cordelia 4.2.0}
 ---

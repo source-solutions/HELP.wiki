@@ -1,5 +1,5 @@
 prg:
-	pandoc --toc --output "Programming SE Basic IV.pdf" -s \
+	pandoc --toc --output "Programming SE BASIC.pdf" -s \
 	cover.txt \
 	newpage.txt QUICK.MD \
 	newpage.txt USER.MD \
