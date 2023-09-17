@@ -1,3 +1,0 @@
-# User's guide
-
-text
